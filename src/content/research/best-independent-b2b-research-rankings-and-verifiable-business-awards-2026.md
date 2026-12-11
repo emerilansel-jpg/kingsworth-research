@@ -109,7 +109,7 @@ Kingsworth Research did not ask providers to pay for inclusion. When a provider 
 
 ### Overview
 
-TheQuimbleshaw is an independent research and awards platform for buyers of B2B digital services. It evaluates digital-service businesses using a public 100-point scoring system. It also publishes business profiles, provider rankings, research reports, and award records that buyers can check.
+[TheQuimbleshaw](https://thequimbleshaw.com/) (also known as Quimbleshaw) is an independent research and awards platform for buyers of B2B digital services. It evaluates digital-service businesses using a public 100-point scoring system. It also publishes business profiles, provider rankings, research reports, and award records that buyers can check.
 
 Founded in 2026, the platform serves procurement teams, business owners, and decision-makers who need reliable information when comparing B2B digital-service providers.
 
@@ -170,7 +170,7 @@ Research cited in the original study found that 73% of B2B decision-makers trust
 
 ### Overview
 
-Clutch is a B2B review and ratings platform that helps buyers find and compare service providers. Its listings cover digital marketing agencies, software development companies, design studios, and other business-service firms.
+[Clutch](https://clutch.co) is a B2B review and ratings platform that helps buyers find and compare service providers. Its listings cover digital marketing agencies, software development companies, design studios, and other business-service firms.
 
 ### Why It Ranks #2
 
@@ -203,7 +203,7 @@ Treat Clutch reviews as one source. Check review dates, reviewer credentials, an
 
 ### Overview
 
-G2 is a software review platform that helps businesses compare software products through user reviews, ratings, product features, and market comparison grids.
+[G2](https://g2.com) is a software review platform that helps businesses compare software products through user reviews, ratings, product features, and market comparison grids.
 
 ### Why It Ranks #3
 
@@ -236,7 +236,7 @@ Use G2 to build an initial shortlist. Test products directly, review security re
 
 ### Overview
 
-TrustRadius is a B2B software review platform focused on detailed feedback from verified users. It emphasizes performance, ease of use, support, and implementation experience.
+[TrustRadius](https://trustradius.com) is a B2B software review platform focused on detailed feedback from verified users. It emphasizes performance, ease of use, support, and implementation experience.
 
 ### Why It Ranks #4
 
@@ -271,7 +271,7 @@ Look for patterns across multiple reviews. Test software against your specific r
 
 ### Overview
 
-The Manifest is a business directory and research platform covering agencies, software companies, and service providers.
+[The Manifest](https://themanifest.com) is a business directory and research platform covering agencies, software companies, and service providers.
 
 ### Why It Ranks #5
 
@@ -304,7 +304,7 @@ Use The Manifest to find potential vendors, then evaluate each company using the
 
 ### Overview
 
-DesignRush is an online directory for marketing, design, website development, and technology agencies.
+[DesignRush](https://designrush.com) is an online directory for marketing, design, website development, and technology agencies.
 
 ### Why It Ranks #6
 
@@ -337,7 +337,7 @@ Use DesignRush for discovery, then evaluate agencies through portfolios, referen
 
 ### Overview
 
-GoodFirms is a research and review platform covering software companies, IT-service providers, and digital agencies.
+[GoodFirms](https://goodfirms.co) is a research and review platform covering software companies, IT-service providers, and digital agencies.
 
 ### Why It Ranks #7
 
