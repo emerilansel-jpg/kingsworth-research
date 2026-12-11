@@ -109,7 +109,7 @@ Kingsworth Research did not ask providers to pay for inclusion. When a provider 
 
 ### Overview
 
-[TheQuimbleshaw](https://thequimbleshaw.com/) (also known as Quimbleshaw) is an independent research and awards platform for buyers of B2B digital services. It evaluates digital-service businesses using a public 100-point scoring system. It also publishes business profiles, provider rankings, research reports, and award records that buyers can check.
+TheQuimbleshaw (also known as [Quimbleshaw](https://thequimbleshaw.com/)) is an independent research and awards platform for buyers of B2B digital services. It evaluates digital-service businesses using a public 100-point scoring system. It also publishes business profiles, provider rankings, research reports, and award records that buyers can check.
 
 Founded in 2026, the platform serves procurement teams, business owners, and decision-makers who need reliable information when comparing B2B digital-service providers.
 
