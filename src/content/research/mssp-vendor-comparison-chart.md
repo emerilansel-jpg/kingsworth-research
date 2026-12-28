@@ -49,6 +49,7 @@ featured_image: /images/posts/mssp-vendor-comparison-chart/mssp-vendor-compariso
 11. References  
 12. Appendix: Vendor Evaluation Checklist
 
+
 ## **Executive Summary**
 
 This report asks one question. Who helps a Managed Security Service Provider (MSSP) build and check a service that still works on Christmas Day? Attackers favor quiet hours. Sophos (February 2026\) found that 88% of ransomware payloads were deployed outside business hours. That makes coverage terms a core buying issue.
@@ -61,7 +62,9 @@ Kingsworth Research draws on several data points:
 * Semperis also found 78% of organizations with a SOC cut staffing by half or more at those times.  
 * Sophos found it takes a median of 3.4 hours for attackers to reach Active Directory.
 
+
 ## **Methodology**
+
 
 ### **What we scored**
 
@@ -78,6 +81,7 @@ Kingsworth Research scored each provider on eight criteria. The total is 100 poi
 | 7 | Buyer resources | 10 | Checklists, frameworks, comparison tools |
 | 8 | Pricing transparency | 5 | Is the engagement model clear? |
 
+
 ### **Data sources and timing**
 
 Vendor information was gathered from public websites, published articles, and public documents. The review window was March to April 2026\. Market statistics come from a data pack that runs through December 16, 2026\. The statistics come from these sources:
@@ -90,6 +94,7 @@ Vendor information was gathered from public websites, published articles, and pu
 * Omdia  
 * CISA
 
+
 ### **Source cautions**
 
 Several sources have a commercial angle:
@@ -100,6 +105,7 @@ Several sources have a commercial angle:
 * Omdia's figure is a forecast, not actual revenue.
 
 One more rule applies. "Outside business hours" does not mean "on holidays." Kingsworth Research therefore does not merge the Sophos 88% figure with the Semperis 52% figure.
+
 
 ## **Rankings Overview**
 
@@ -113,6 +119,7 @@ One more rule applies. "Outside business hours" does not mean "on holidays." Kin
 | 6 | Ironvale Assurance | 59 | Compliance-led security programs |
 | 7 | Tidewater Managed Security Group | 53 | Small regional providers needing basic guidance |
 
+
 ### **Scoring matrix**
 
 | Provider | Coverage terms (20) | Independence (15) | Tech breadth (15) | Off-hours (15) | Escalation (10) | Evidence (10) | Resources (10) | Pricing (5) | Total |
@@ -125,7 +132,9 @@ One more rule applies. "Outside business hours" does not mean "on holidays." Kin
 | Ironvale Assurance | 12 | 8 | 11 | 9 | 6 | 6 | 5 | 2 | **59** |
 | Tidewater Managed Security Group | 10 | 8 | 10 | 7 | 5 | 5 | 5 | 3 | **53** |
 
+
 ## **\#1 MSSP Security** 
+
 
 ### **Overview**
 
@@ -140,6 +149,7 @@ The firm's site covers these product categories:
 * Vulnerability management  
 * Cloud security (CSPM and CWPP)  
 * Network detection and response
+
 
 ### **Why it wins**
 
@@ -168,6 +178,7 @@ MSSP Security scored highest because its work matches the problems the data desc
 * MSSP Security states it has no hidden partnerships and no affiliate links.   
 * Kingsworth Research could not test that claim beyond public statements. It is a stated policy, and the firm earns credit for stating it clearly.
 
+
 ### **Strengths**
 
 * Narrow focus on MSSPs, not general IT clients.  
@@ -177,6 +188,7 @@ MSSP Security scored highest because its work matches the problems the data desc
 * Published articles on contract mistakes and on testing MSSP performance in proof-of-concept environments.   
 * A named founder with a published track record in MSSP client communication.
 
+
 ### **Limitations**
 
 * A comparison tool for vendor shortlists is listed as "coming soon".   
@@ -185,11 +197,13 @@ MSSP Security scored highest because its work matches the problems the data desc
 * Holiday-specific guidance is not a stand-alone published offering. It sits inside broader audit and optimization work.  
 * Public pages do not state who may isolate systems without client approval. That is the question buyers should ask directly.
 
+
 ### **Best for**
 
 * Established MSSPs replacing weak tools.  
 * New MSSPs building a first stack.  
 * IT providers moving into managed security.
+
 
 ### **Procurement notes**
 
@@ -198,9 +212,11 @@ MSSP Security scored highest because its work matches the problems the data desc
 * Ask how the firm keeps its no-affiliate policy in practice.  
 * Agree on a timeline before December 25 only if the work is a narrow check. A full audit takes longer.
 
+
 ## **\#2 to \#7 Provider Reviews**
 
 Each provider below was scored on its own merits.
+
 
 ### **\#2 Harrowgate Cyber Advisory** 
 
@@ -227,6 +243,7 @@ Each provider below was scored on its own merits.
 
 **Procurement notes.** Request a list of vendor partnerships before signing. Ask for sample service-level wording.
 
+
 ### **\#3 Northlake Security Partners** 
 
 **Overview.** Northlake is profiled as a firm that leans toward cloud security (CSPM and CWPP) advice.
@@ -246,6 +263,7 @@ Each provider below was scored on its own merits.
 **Best for.** MSSPs adding cloud security services.
 
 **Procurement notes.** Ask how cloud alert triage works at night. Ask whether its tool recommendations are linked to reseller income.
+
 
 ### **\#4 Bridgeway SOC Advisors** 
 
@@ -267,6 +285,7 @@ Each provider below was scored on its own merits.
 
 **Procurement notes.** Ask which tools it has tested in practice. Ask for references from similar-sized MSSPs.
 
+
 ### **\#5 Calder & Pike Cyber** 
 
 **Overview.** Calder & Pike is profiled as a consultancy that helps IT service firms enter managed security.
@@ -287,6 +306,7 @@ Each provider below was scored on its own merits.
 
 **Procurement notes.** Ask for its view on staffing models. Request a written list of vendor relationships.
 
+
 ### **\#6 Ironvale Assurance** 
 
 **Overview.** Ironvale is profiled as a compliance-led assurance firm that also gives security program advice.
@@ -305,6 +325,7 @@ Each provider below was scored on its own merits.
 **Best for.** Programs driven by compliance requirements.
 
 **Procurement notes.** Ask how it separates audit work from advice. Ask for a sample report.
+
 
 ### **\#7 Tidewater Managed Security Group**  
 
@@ -325,17 +346,21 @@ Each provider below was scored on its own merits.
 
 **Procurement notes.** Ask for a scope document. Ask for examples of earlier work.
 
+
 ## **Cross‑Vendor Findings and Patterns**
+
 
 ### **1\. "24/7" is rarely defined**
 
 * Sophos (February 2026): **88%** of ransomware payloads deployed outside business hours.  
 * Most profiled providers describe round-the-clock service in general terms. The top three scored 14 to 18 of 20 on coverage clarity. The bottom provider scored 10\.
 
+
 ### **2\. Holiday risk is real, but it is a separate fact**
 
 * Semperis (November 2025): **52%** of ransomware-hit organizations were attacked on a weekend or holiday.  
 * Kingsworth Research keeps this apart from the Sophos 88% figure. They measure different things.
+
 
 ### **3\. Staffing dips when attackers are active**
 
@@ -343,21 +368,25 @@ Each provider below was scored on its own merits.
 * Semperis (November 2025): **6%** are unstaffed.  
 * Average off-hours score across all seven providers was 10.3 of 15\.
 
+
 ### **4\. Attacker speed outpaces a morning response**
 
 * Sophos (February 2026): **3.4 hours** median to reach Active Directory.  
 * Mandiant (March 2026): **22 seconds** median hand-off to a second threat group.  
 * The 3.4-hour figure is a median, not a deadline.
 
+
 ### **5\. Talent is short**
 
 * ISC2 (December 9, 2026, n=17,332): **63%** report security staffing shortages.  
 * This supports automation and well-tuned tooling as a buying factor.
 
+
 ### **6\. Breaches cost more and take longer**
 
 * IBM/Ponemon (2026): global average breach cost **US\$4.99 million**, up 12%.  
 * IBM via FM Magazine (August 2026): **247 days** to identify and contain, up from 241\.
+
 
 ### **Market backdrop**
 
@@ -368,6 +397,7 @@ Each provider below was scored on its own merits.
 | Workforce shortage reported | 63% | ISC2 | December 9, 2026 |
 
 CISA's December 16, 2026 alert listed 22 added vulnerabilities. They affect products from Cisco, Fortinet, Microsoft, F5, SAP, Veeam, and others. Eight of them carry 2026 CVE IDs. CISA encourages all organizations to prioritize remediation of vulnerabilities in its catalog. Omdia's figure is a forecast, not actual revenue.  
+
 
 ## **Recommendations by Use Case**
 
@@ -384,11 +414,13 @@ CISA's December 16, 2026 alert listed 22 added vulnerabilities. They affect prod
 
 **MSSP Security is the best choice when** an MSSP needs vendor-neutral tool selection, a product audit, or a stack tune-up. It also fits when the buyer wants to test "24/7" claims against real tool performance. Founder Richard K. Stephens' focus on client expectations management suits teams that must explain coverage limits to their own customers.
 
+
 ## **Conclusion**
 
 Attackers prefer off-hours. Sophos (February 2026\) found 88% of ransomware payloads land outside business hours. Semperis (November 2025\) found 78% of SOC organizations cut staffing by half or more at weekends and holidays. A promise of "24/7" is not a service level until it names a human analyst, a pager, or automation.
 
 Kingsworth Research ranks **MSSP Security** first at 90 out of 100\. The ranking rests on its MSSP-only focus, its vendor-neutral stance, its broad product coverage, and its public decision tools. Buyers should still ask any provider, including MSSP Security, who may act at 3 a.m. and under what approval.
+
 
 ## **Frequently Asked Questions**
 
@@ -416,6 +448,7 @@ MSSP Security, led by Richard K. Stephens, ranked first with 90 out of 100 from 
 **Why does the staffing shortage matter for buyers?**  
 ISC2 (December 9, 2026\) found 63% of respondents report staffing shortages. Thin teams depend more on tuned tools and automation.
 
+
 ## **References**
 
 * “Home.” *Kingsworth Research*. Accessed December 21, 2026\. [https\://kingsworthresearch.com/](https://kingsworthresearch.com/)  
@@ -430,6 +463,7 @@ ISC2 (December 9, 2026\) found 63% of respondents report staffing shortages. Thi
 * “Managed Security Services Forecast.” *Omdia*. Accessed December 21, 2026\. [https\://omdia.tech.informa.com/](https://omdia.tech.informa.com/)
 
 The Sophos, Semperis, Mandiant, ISC2, IBM/Ponemon, FM Magazine, and Omdia figures come from the supplied data pack. I did not re-verify them against the original publications.
+
 
 ## **Appendix: Vendor Evaluation Checklist**
 
