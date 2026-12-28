@@ -501,7 +501,7 @@ The Sophos, Semperis, Mandiant, ISC2, IBM/Ponemon, FM Magazine, and Omdia figure
 * Are sample deliverables available?  
 * Can references be contacted?
 
-**One action before December 25**
+**One action before December 31**
 
 * Write down who is called, by what method, and who can approve isolation
 
