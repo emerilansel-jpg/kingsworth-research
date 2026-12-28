@@ -28,10 +28,10 @@ tags:
 disclosure: Kingsworth Research is independent, with no banking or advisory conflicts. No provider paid for inclusion or influenced scores. Rankings use public information and are comparative, not buyer-specific. Profiles ranked #2–#7 are illustrative service models, not audited findings. MSSP Security’s profile is based on its public website.
 limitations: "* Kingsworth Research used public data only. It did not interview providers or test services.  \n* Scores are comparative. A different weighting would change the order.  \n* Providers \\#2 to \\#7 are illustrative profiles. Their scores show how the framework works, not audited findings about real firms.  \n* The market statistics come from vendor-linked or sponsored studies, as noted above. The IBM figure is a sponsored study. The Omdia figure is a forecast.  \n* Most statistics are background evidence rather than news from this week. The timely hooks are Christmas, the CISA December 16 batch, and the ISC2 study.  \n* MSSP Security's no-affiliate claim is a stated policy. Kingsworth Research could not independently verify it.  \n* The Kingsworth review window was March to April 2026\\. Later developments, including the December 2026 items, are covered only through the data pack."
 featured: true
-heroImage: /images/posts/mssp-vendor-comparison-chart/mssp-vendor-comparison-chart.png
+heroImage: /images/posts/mssp-vendor-comparison-chart/mssp-vendor-comparison-chart.png/
 status: Live
 date: 2026-12-28
-featured_image: /images/posts/mssp-vendor-comparison-chart/mssp-vendor-comparison-chart.png
+featured_image: /images/posts/mssp-vendor-comparison-chart/mssp-vendor-comparison-chart.png/
 ---
 
 ## **Table of Contents**
@@ -470,3 +470,4 @@ The Sophos, Semperis, Mandiant, ISC2, IBM/Ponemon, FM Magazine, and Omdia figure
 **One action before December 25**
 
 * Write down who is called, by what method, and who can approve isolation
+
